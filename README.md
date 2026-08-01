@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hallo, ich bin Paul 👋
 
-<!--
-**PaulRCodes/PaulRCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Angehender Wirtschaftsinformatik-Student & Tech-Enthusiast
 
-Here are some ideas to get you started:
+Hier dokumentiere ich meine Reise in die Welt der IT und Wirtschaft. Aktuell absolviere ich einen systematischen 4-Wochen-Lernplan, um starke Praxis-Skills aufzubauen.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Aktueller Fokus: Grundlagen der Programmierlogik mit Python (Variablen, Bedingungen & Logik)
+- 📊 Nächste Ziele: Relationale Datenbanken mit SQL & Datenanalyse
+- 🎯 Langzeitziel: Entwicklung von eigenen KI-Projekten (Machine Learning)
+
+ Meine Tech-Ausstattung für den Start:
+- Sprachen: Python (im Aufbau)
+- Tools: VS Code, Git
